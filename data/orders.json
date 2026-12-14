@@ -1,0 +1,102 @@
+[
+  {
+    "id": "ORD-1001",
+    "customer": "Customer 1",
+    "status": "Delivered",
+    "amount": 49.99,
+    "delivered": true,
+    "days_since_delivery": 12,
+    "category": "Accessories",
+    "refunded": false
+  },
+  {
+    "id": "ORD-1002",
+    "customer": "Customer 2",
+    "status": "Delayed",
+    "amount": 129,
+    "delivered": false,
+    "days_since_delivery": 0,
+    "category": "Electronics",
+    "refunded": false
+  },
+  {
+    "id": "ORD-1003",
+    "customer": "Customer 3",
+    "status": "In transit",
+    "amount": 35.5,
+    "delivered": false,
+    "days_since_delivery": 0,
+    "category": "Books",
+    "refunded": false
+  },
+  {
+    "id": "ORD-1004",
+    "customer": "Customer 4",
+    "status": "Delivered",
+    "amount": 249,
+    "delivered": true,
+    "days_since_delivery": 4,
+    "category": "Electronics",
+    "refunded": false
+  },
+  {
+    "id": "ORD-1005",
+    "customer": "Customer 5",
+    "status": "Cancelled",
+    "amount": 75,
+    "delivered": false,
+    "days_since_delivery": 0,
+    "category": "Home",
+    "refunded": false
+  },
+  {
+    "id": "ORD-1006",
+    "customer": "Customer 6",
+    "status": "Delayed",
+    "amount": 399,
+    "delivered": false,
+    "days_since_delivery": 0,
+    "category": "Appliances",
+    "refunded": false
+  },
+  {
+    "id": "ORD-1007",
+    "customer": "Customer 7",
+    "status": "Delivered",
+    "amount": 19.99,
+    "delivered": true,
+    "days_since_delivery": 45,
+    "category": "Accessories",
+    "refunded": false
+  },
+  {
+    "id": "ORD-1008",
+    "customer": "Customer 8",
+    "status": "Processing",
+    "amount": 89,
+    "delivered": false,
+    "days_since_delivery": 0,
+    "category": "Clothing",
+    "refunded": false
+  },
+  {
+    "id": "ORD-1009",
+    "customer": "Customer 9",
+    "status": "Delivered",
+    "amount": 150,
+    "delivered": true,
+    "days_since_delivery": 2,
+    "category": "Clothing",
+    "refunded": false
+  },
+  {
+    "id": "ORD-1010",
+    "customer": "Customer 10",
+    "status": "Lost in transit",
+    "amount": 210,
+    "delivered": false,
+    "days_since_delivery": 0,
+    "category": "Electronics",
+    "refunded": false
+  }
+]
