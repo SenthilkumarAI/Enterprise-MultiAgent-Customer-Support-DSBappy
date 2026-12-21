@@ -1,4 +1,6 @@
 """FastAPI API: real cloud services, durable conversation, isolated Pinecone memory."""
+
+# To Execute the fiel ==> uv run uvicorn app.main:app --reload
 # UUIDs create conversation IDs, JSON supports payload handling, and logging reports failures.
 import uuid, json, logging
 # Path resolves the static and template folders relative to this module.

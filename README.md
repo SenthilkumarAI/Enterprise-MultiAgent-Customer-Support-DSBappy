@@ -16,3 +16,6 @@ https://www.youtube.com/watch?v=5lpDjd347FQ
 - AWS
 - Pinecone
 - Glassflow-rius
+
+## Remember
+1. Always connect the database via password and then try to execute the application.
